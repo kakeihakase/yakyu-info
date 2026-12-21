@@ -69,6 +69,7 @@ details{margin:10px 0}summary{cursor:pointer;font-weight:700}
 <button data-tab="schedule">日程</button>
 <button data-tab="transfers">移籍・話題</button>
 <button data-tab="yosou">順位予想・ドラフト</button>
+<button data-tab="fan">ファンコーナー</button>
 </nav>
 </header>
 <main>
@@ -203,6 +204,61 @@ details{margin:10px 0}summary{cursor:pointer;font-weight:700}
 <p class="muted">球団ごとの詳しい分析（指名選手の一軍出場・定着状況など）は準備中です。公式記録で確認できた範囲から順に拡充します。</p>
 </section>
 
+<section id="tab-fan" hidden>
+<h2>ファンコーナー</h2>
+<div class="card">
+<p>ファンのみなさんと一緒に盛り上がる参加型コーナーです。参加はX <a href="https://x.com/kakeihakase">@kakeihakase</a> の各募集投稿への返信でお願いします。</p>
+<p class="muted">注意：返信には個人情報（本名・住所・電話番号・メールアドレスなど）を書かないでください。いただいた意見は、集計結果や代表的な意見としてサイトに掲載する場合があります。</p>
+</div>
+
+<h3>推し球団アンケート</h3>
+<div class="card">
+<p>あなたの推し球団を教えてください。X <a href="https://x.com/kakeihakase">@kakeihakase</a> でアンケートを実施し、結果をこのページで集計します。</p>
+<p class="muted">現在は集計開始前です。票数はアンケート実施後に掲載します。</p>
+</div>
+<div class="tblwrap"><table>
+<tr><th>球団</th><th>票数</th></tr>
+<tr><td class="team">阪神タイガース</td><td>集計開始前</td></tr>
+<tr><td class="team">読売ジャイアンツ</td><td>集計開始前</td></tr>
+<tr><td class="team">横浜DeNAベイスターズ</td><td>集計開始前</td></tr>
+<tr><td class="team">広島東洋カープ</td><td>集計開始前</td></tr>
+<tr><td class="team">東京ヤクルトスワローズ</td><td>集計開始前</td></tr>
+<tr><td class="team">中日ドラゴンズ</td><td>集計開始前</td></tr>
+<tr><td class="team">福岡ソフトバンクホークス</td><td>集計開始前</td></tr>
+<tr><td class="team">埼玉西武ライオンズ</td><td>集計開始前</td></tr>
+<tr><td class="team">北海道日本ハムファイターズ</td><td>集計開始前</td></tr>
+<tr><td class="team">オリックス・バファローズ</td><td>集計開始前</td></tr>
+<tr><td class="team">千葉ロッテマリーンズ</td><td>集計開始前</td></tr>
+<tr><td class="team">東北楽天ゴールデンイーグルス</td><td>集計開始前</td></tr>
+</table></div>
+
+<h3>注目選手投票（2027年）</h3>
+<div class="card">
+<p>2027年に注目する若手選手を募集します。X <a href="https://x.com/kakeihakase">@kakeihakase</a> の募集投稿への返信で、選手名と球団名、その理由を送ってください。</p>
+<p class="muted">現在は集計開始前です。票数は募集・集計後に掲載します。</p>
+</div>
+<div class="tblwrap"><table>
+<tr><th>順位</th><th>選手（球団）</th><th>票数</th></tr>
+<tr><td>1</td><td class="team">集計開始前</td><td>集計開始前</td></tr>
+<tr><td>2</td><td class="team">集計開始前</td><td>集計開始前</td></tr>
+<tr><td>3</td><td class="team">集計開始前</td><td>集計開始前</td></tr>
+<tr><td>4</td><td class="team">集計開始前</td><td>集計開始前</td></tr>
+<tr><td>5</td><td class="team">集計開始前</td><td>集計開始前</td></tr>
+</table></div>
+
+<h3>ドラフト評価の意見募集</h3>
+<div class="card">
+<p>各球団の「ドラフト10年」評価（球団タブの中のシート）について、意見を募集します。X <a href="https://x.com/kakeihakase">@kakeihakase</a> の募集投稿への返信で、球団名と、どの年の指名・どの選手の評価についての意見か分かる形で送ってください。</p>
+<p class="muted">評価は一軍通算実績の規模を主基準とした区分です。いただいた意見は、今後の見直しの参考にします。</p>
+</div>
+
+<h3>みんなの順位予想（2027年）</h3>
+<div class="card">
+<p>2027年シーズンの順位予想も募集中です。詳しくは「順位予想・ドラフト」タブをご覧ください。</p>
+<p><strong>締切：2027年3月25日まで</strong>（公式戦開始前まで。2027年シーズン開幕は3月26日です）</p>
+</div>
+</section>
+
 <div class="ad">広告枠</div>
 </main>
 <footer>
@@ -254,7 +310,7 @@ function renderTeams(){
 renderTeams();
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));b.classList.add('active');
-  ['standings','teams','schedule','transfers','yosou'].forEach(id=>document.getElementById('tab-'+id).hidden=id!==b.dataset.tab);
+  ['standings','teams','schedule','transfers','yosou','fan'].forEach(id=>document.getElementById('tab-'+id).hidden=id!==b.dataset.tab);
 });
 </script>
 </body>
