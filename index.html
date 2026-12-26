@@ -328,6 +328,8 @@ document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));b.classList.add('active');
   ['standings','teams','schedule','transfers','yosou','fan'].forEach(id=>document.getElementById('tab-'+id).hidden=id!==b.dataset.tab);
 });
+// #tab-xxx で直接開かれたら該当区画を開く（2026-12-26 無料実践91）
+(function(){var h=location.hash.replace('#tab-','');if(['standings','teams','schedule','transfers','yosou','fan'].indexOf(h)>=0){var b=document.querySelector('nav button[data-tab="'+h+'"]');if(b)b.click();}})();
 </script>
 </body>
 </html>

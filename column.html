@@ -30,6 +30,7 @@ main{max-width:1080px;margin:auto;padding:8px 16px 32px}
 .ad{border:1px dashed var(--line);border-radius:12px;padding:14px;text-align:center;color:var(--muted);font-size:13px;margin:14px 0;background:var(--card2)}
 nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
 nav button{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer}
+nav a{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;text-decoration:none}
 nav button.active{background:var(--accent);color:#ffffff;border-color:var(--accent);font-weight:700}
 h2{font-size:24px;color:#1e3a8a;border-left:8px solid #dc2626;padding-left:10px;margin:22px 0 10px}
 h3{font-size:16px;margin:18px 0 8px}
@@ -71,13 +72,13 @@ details{margin:10px 0}summary{cursor:pointer;font-weight:700}
 <header>
 <h1>⚾ プロ野球コラム</h1>
 <p class="sub">NPB12球団の順位・日程・移籍情報（無料）｜確認日：2026年12月22日｜現在はオフシーズンです</p>
-<nav>
-<button class="active" data-tab="standings">順位表</button>
-<button data-tab="teams">球団</button>
-<button data-tab="schedule">日程</button>
-<button data-tab="transfers">移籍・話題</button>
-<button data-tab="yosou">順位予想・ドラフト</button>
-<button data-tab="fan">ファンコーナー</button>
+<nav aria-label="プロ野球トップの区画">
+<a href="index.html#tab-standings">順位表</a>
+<a href="index.html#tab-teams">球団</a>
+<a href="index.html#tab-schedule">日程</a>
+<a href="index.html#tab-transfers">移籍・話題</a>
+<a href="index.html#tab-yosou">順位予想・ドラフト</a>
+<a href="index.html#tab-fan">ファンコーナー</a>
 </nav>
 </header>
 <!--kuma-popular-v1--><style data-kuma-popular>.kuma-guide{max-width:1080px;margin:16px auto;padding:16px 18px;background:#fff;border:2px solid #0b5442;border-radius:16px;color:#1f2937;line-height:1.7;font-size:16px}.kuma-guide h2{font-size:20px;margin:0 0 8px;color:#0b5442;border:0;padding:0}.kuma-guide p{margin:6px 0}.kuma-steps{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.kuma-steps a,.kuma-steps span{flex:1 1 150px;text-align:center;padding:10px 8px;border-radius:12px;background:#ecfdf5;color:#065f46;font-weight:700;text-decoration:none;border:1px solid #a7f3d0}.kuma-bars{margin:10px 0}.kuma-bar{display:flex;align-items:center;gap:8px;margin:6px 0}.kuma-bar b{width:110px;font-size:14px}.kuma-bar i{display:block;height:14px;border-radius:7px;background:linear-gradient(90deg,#0b5442,#f59e0b)}.kuma-next{border-color:#b45309;background:#fffbeb}.kuma-next h2{color:#92400e}</style><section class="kuma-guide" aria-label="このページの案内"><h2>誰向け？</h2><p>プロ野球のニュース、コラム、セ・パ両リーグの順位を比べたいファン向けです。</p><div class="kuma-steps"><a href="central.html">1 セ・リーグ</a><a href="pacific.html">2 パ・リーグ</a><a href="news.html">3 ニュース</a></div></section>
